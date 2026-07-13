@@ -232,3 +232,5 @@ def desativar_tecnico(id_tecnico):
 
     repositorio.atualizar_chamados_tecnico_inativo(id_tecnico)
 
+def a():
+    pass
